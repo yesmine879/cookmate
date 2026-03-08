@@ -1,0 +1,44 @@
+name: cookmate
+description: Votre Compagnon Recettes Intelligent
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  google_fonts: ^6.1.0
+  path_provider: ^2.1.1
+  image_picker: ^1.2.1
+  share_plus: ^7.2.1
+  intl: ^0.18.1
+  
+  # 🔔 Nouvelles dépendances pour vibration et sonnerie
+  vibration: ^2.0.0
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.6
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/images/icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    # 🔊 Optionnel : Ajoutez un dossier pour les sons
+    - assets/sounds/
